@@ -2,22 +2,35 @@
 layout: default
 ---
 <section class="hero">
-  <h1>{{ site.title }}</h1>
-  <p>{{ site.description }}</p>
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">The Ship's Log</p>
+      <h1>{{ site.title }}</h1>
+      <div class="rule"></div>
+      <p class="tagline">{{ site.description }}</p>
+      {% if site.posts.size > 0 %}<a class="btn" href="{{ site.posts.first.url | relative_url }}">Read the log</a>{% endif %}
+    </div>
+    <div class="hero-photo">
+      <img src="{{ '/assets/hero.jpg' | relative_url }}" alt="Our ketch at anchor on calm water, with the skipper standing at the bow" width="1200" height="699">
+    </div>
+  </div>
 </section>
 
-<section class="post-list">
-  {% for post in site.posts %}
-  <a class="card" href="{{ post.url | relative_url }}">
-    <p class="meta">
-      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%B %-d, %Y' }}</time>
-      {% if post.category %}<span class="tag">{{ post.category }}</span>{% endif %}
-    </p>
-    <h2>{{ post.title }}</h2>
-    <p class="excerpt">{{ post.excerpt | strip_html | truncatewords: 40 }}</p>
-    <span class="more">Read more →</span>
-  </a>
-  {% else %}
-  <p>No posts yet. Check back soon.</p>
-  {% endfor %}
-</section>
+<main class="wrap posts-section">
+  <div class="section-head">
+    <p class="eyebrow dark">Latest entries</p>
+    <h2>From the Log</h2>
+  </div>
+  <div class="post-grid">
+    {% for post in site.posts %}
+    <a class="card" href="{{ post.url | relative_url }}">
+      <p class="meta">{{ post.date | date: '%B %-d, %Y' }}{% if post.category %} · <span>{{ post.category }}</span>{% endif %}</p>
+      <h3>{{ post.title }}</h3>
+      <p class="excerpt">{{ post.excerpt | strip_html | truncatewords: 40 }}</p>
+      <span class="more">Continue reading →</span>
+    </a>
+    {% else %}
+    <p>No entries yet. Check back soon.</p>
+    {% endfor %}
+  </div>
+</main>
