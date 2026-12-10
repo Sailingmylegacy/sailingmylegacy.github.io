@@ -1,0 +1,43 @@
+media:
+  input: assets/images
+  output: /assets/images
+
+content:
+  - name: posts
+    label: Posts
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, category]
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: category
+        label: Type
+        type: select
+        default: Blog post
+        options:
+          values: [Blog post, Article]
+      - name: body
+        label: Write your post
+        type: rich-text
+
+  - name: about
+    label: About page
+    type: file
+    path: about.md
+    fields:
+      - name: title
+        type: string
+      - name: permalink
+        type: string
+        hidden: true
+      - name: layout
+        type: string
+        hidden: true
+      - name: body
+        label: Content
+        type: rich-text

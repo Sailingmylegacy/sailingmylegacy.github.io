@@ -1,0 +1,21 @@
+title: Sailing My Legacy
+description: Stories, articles and thoughts from the voyage.
+url: "https://sailingmylegacy.github.io"
+baseurl: ""
+timezone: America/Chicago
+permalink: /:year/:month/:day/:title/
+markdown: kramdown
+exclude:
+  - README.md
+  - pages.yml
+  - .pages.yml
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+  - scope:
+      path: ""
+    values:
+      layout: default
