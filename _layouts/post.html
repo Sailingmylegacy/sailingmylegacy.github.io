@@ -2,13 +2,10 @@
 layout: default
 ---
 <article class="post">
-  <p class="meta">
-    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time>
-    {% if page.category %}<span class="tag">{{ page.category }}</span>{% endif %}
-  </p>
+  <p class="meta">{{ page.date | date: '%B %-d, %Y' }}{% if page.category %} · <span>{{ page.category }}</span>{% endif %}</p>
   <h1>{{ page.title }}</h1>
   <div class="post-body">
     {{ content }}
   </div>
-  <p class="back"><a href="{{ '/' | relative_url }}">← All posts</a></p>
+  <p class="back"><a href="{{ '/' | relative_url }}">← All entries</a></p>
 </article>
