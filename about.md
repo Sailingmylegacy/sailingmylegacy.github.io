@@ -3,6 +3,35 @@ title: About
 permalink: /about/
 layout: page
 ---
-Welcome to **Legacy Sails Away**. This is a place for stories, articles and reflections from the journey.
+![Legacy at anchor on calm water]({{ '/assets/hero.jpg' | relative_url }})
 
-*(Tell Claude what you'd like this page to say and it will update it.)*
+## Meet *Legacy*
+
+*Legacy* is a 1980 Pearson 365 ketch. Designed by William Shaw and built by Pearson Yachts between 1976 and 1982, the 365 was drawn as a solid fiberglass cruiser: comfortable to live aboard, steady in a seaway, and easy enough for a small crew to handle. Her two-masted ketch rig spreads the sail plan out, which makes for smaller, more manageable sails. That's a real gift when you're sailing alone.
+
+| | |
+|---|---|
+| **Builder** | Pearson Yachts |
+| **Designer** | William Shaw |
+| **Year** | 1980 |
+| **Rig** | Masthead ketch |
+| **Length overall** | 36' 5" |
+| **Waterline length** | 30' 0" |
+| **Beam** | 11' 5" |
+| **Draft** | 4' 6" |
+| **Displacement** | 17,700 lb |
+| **Ballast** | 7,300 lb |
+| **Sail area** | 613 sq ft |
+| **Keel** | Fin keel with skeg-hung rudder |
+| **Hull speed** | about 7.3 knots |
+
+## The Refit
+
+*Legacy* has been mine since 2019, and I've been refitting her ever since, one project at a time, getting her ready for open water. The work, the lessons and the occasional setback will all find their way into the log.
+
+## The Voyage
+
+When she's ready, I'll be sailing *Legacy* solo from our home port of **Gulfport, Mississippi**, across the Gulf and on to **the Bahamas**. This site is where I'll share the preparation, the passage and whatever the sea has to teach along the way.
+
+Fair winds,  
+*The skipper of Legacy*
