@@ -5,26 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lato:wght@400;700&display=swap">
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 </head>
 <body>
   <header class="site-header">
-    <div class="wrap">
+    <div class="wrap header-inner">
       <a class="brand" href="{{ '/' | relative_url }}">
-        <svg class="sail" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4 L20 28 L8 28 Z" fill="currentColor" opacity=".85"/><path d="M22 8 L22 28 L33 28 Z" fill="currentColor" opacity=".55"/><path d="M5 31 Q20 37 35 31 L32 35 Q20 39 8 35 Z" fill="currentColor"/></svg>
+        <svg class="sail" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4 L20 28 L8 28 Z" fill="#ffffff"/><path d="M22 8 L22 28 L33 28 Z" fill="#d8bb82"/><path d="M5 31 Q20 37 35 31 L32 35 Q20 39 8 35 Z" fill="#ffffff"/></svg>
         {{ site.title }}
       </a>
       <nav>
-        <a href="{{ '/' | relative_url }}">Home</a>
-        <a href="{{ '/about/' | relative_url }}">About</a>
+        <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active"{% endif %}>Home</a>
+        <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} class="active"{% endif %}>About</a>
       </nav>
     </div>
   </header>
-  <main class="wrap">
-    {{ content }}
-  </main>
-  <footer class="site-footer">
-    <div class="wrap">© {{ site.time | date: '%Y' }} {{ site.title }}</div>
-  </footer>
+  {{ content }}
+  <footer class="site-footer">© {{ site.time | date: '%Y' }} {{ site.title }} · Fair winds</footer>
 </body>
 </html>
