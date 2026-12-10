@@ -5,12 +5,6 @@ layout: page
 ---
 ![Legacy at anchor on calm water]({{ '/assets/hero.jpg' | relative_url }})
 
-## The Skipper
-
-I'm Scott, 57 years old, and the one-man crew of *Legacy*. My background is in electronics, including a few years working in the marine electronics field, so wiring, instruments and the systems that keep a boat alive are home turf for me.
-
-I do everything myself. If I can do it, I refuse to pay someone else to, and that goes for every wire, fitting and fiberglass patch on this boat.
-
 ## Meet *Legacy*
 
 *Legacy* is a 1980 Pearson 365 ketch. Designed by William Shaw and built by Pearson Yachts between 1976 and 1982, the 365 was drawn as a solid fiberglass cruiser: comfortable to live aboard, steady in a seaway, and easy enough for a small crew to handle. Her two-masted ketch rig spreads the sail plan out, which makes for smaller, more manageable sails. That's a real gift when you're sailing alone.
@@ -30,6 +24,12 @@ I do everything myself. If I can do it, I refuse to pay someone else to, and tha
 | **Sail area** | 613 sq ft |
 | **Keel** | Fin keel with skeg-hung rudder |
 | **Hull speed** | about 7.3 knots |
+
+## The Skipper
+
+I'm Scott, the one-man crew of *Legacy*. My background is in electronics, including a few years working in the marine electronics field, so wiring, instruments and the systems that keep a boat alive are home turf for me.
+
+I do everything myself. If I can do it, I refuse to pay someone else to, and that goes for every wire, fitting and fiberglass patch on this boat.
 
 ## The Refit
 
