@@ -79,3 +79,8 @@ nav a:hover, nav a.active { color: #fff; border-bottom-color: var(--gold); }
 .map-frame iframe { position: relative; display: block; width: 100%; height: 460px; border: 0; background: #e8efe9; }
 .map-note { text-align: center; margin: 20px 0 0; font-size: 14px; color: var(--muted); }
 @media (max-width: 640px) { .map-frame iframe { height: 340px; } }
+.section-head h1 { margin: 0; font-size: 48px; }
+.map-page { padding-bottom: 88px; }
+.map-page .map-frame { max-width: 1080px; }
+.map-page .map-frame iframe { height: 620px; }
+@media (max-width: 640px) { .map-page .map-frame iframe { height: 440px; } .section-head h1 { font-size: 38px; } }
