@@ -1,17 +1,18 @@
 ---
 layout: default
 ---
+<link rel="stylesheet" href="{{ '/assets/nautical/nautical.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <section class="hero">
   <div class="wrap hero-inner">
     <div class="hero-text">
       <p class="eyebrow">The Ship's Log</p>
-      <h1>{{ site.title }}</h1>
-      <div class="rule"></div>
+      <h1 class="hero-board"><img src="{{ '/assets/nautical/title-board.webp' | relative_url }}" alt="{{ site.title }}" width="900" height="385"></h1>
       <p class="tagline">{{ site.description }}</p>
       {% if site.posts.size > 0 %}<a class="btn" href="{{ site.posts.first.url | relative_url }}">Read the log</a>{% endif %}
     </div>
-    <div class="hero-photo">
-      <img src="{{ '/assets/hero.jpg' | relative_url }}" alt="Our ketch at anchor on calm water, with the skipper standing at the bow" width="1200" height="699">
+    <div class="hero-photo chart-photo">
+      <img class="photo" src="{{ '/assets/hero.jpg' | relative_url }}" alt="Our ketch at anchor on calm water, with the skipper standing at the bow" width="1200" height="699">
+      <img class="frame" src="{{ '/assets/nautical/chart-frame.webp' | relative_url }}" alt="" aria-hidden="true">
     </div>
   </div>
 </section>
