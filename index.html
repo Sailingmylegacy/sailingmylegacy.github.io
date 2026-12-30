@@ -3,17 +3,17 @@ layout: default
 ---
 <link rel="stylesheet" href="{{ '/assets/nautical/nautical.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <section class="hero">
-  <div class="wrap hero-inner">
-    <div class="hero-text">
-      <p class="eyebrow">The Ship's Log</p>
-      <h1 class="hero-board"><img src="{{ '/assets/nautical/title-board.webp' | relative_url }}" alt="{{ site.title }}" width="900" height="385"></h1>
+  <div class="scene">
+    <div class="words">
+      <h1>
+        <img class="name-board" src="{{ '/assets/nautical/legacy-board.webp' | relative_url }}?v={{ site.time | date: '%s' }}" alt="Legacy" width="1500" height="332">
+        <img class="sails-away" src="{{ '/assets/nautical/sails-away.webp' | relative_url }}?v={{ site.time | date: '%s' }}" alt="Sails Away" width="856" height="129">
+      </h1>
       <p class="tagline">{{ site.description }}</p>
       {% if site.posts.size > 0 %}<a class="btn" href="{{ site.posts.first.url | relative_url }}">Read the log</a>{% endif %}
     </div>
-    <div class="hero-photo chart-photo">
-      <img class="photo" src="{{ '/assets/hero.jpg' | relative_url }}" alt="Our ketch at anchor on calm water, with the skipper standing at the bow" width="1200" height="699">
-      <img class="frame" src="{{ '/assets/nautical/chart-frame.webp' | relative_url }}" alt="" aria-hidden="true">
-    </div>
+    <div class="rope" aria-hidden="true"></div>
+    <div class="photo" role="img" aria-label="Looking up Legacy's mast under sail, yacht ensign flying from the spreader"></div>
   </div>
 </section>
 
