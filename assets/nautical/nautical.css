@@ -1,21 +1,38 @@
-/* Nautical look for the home page: rope frame, carved title board, chart-frame photo */
+/* Home page: name board over the rig photo, rope frame on wide screens */
+.hero { background: #046c61; container-type: inline-size; }
+.scene h1 { margin: 0; line-height: 0; font-size: 0; }
+.scene h1 img { display: block; height: auto; }
+.scene .name-board { filter: drop-shadow(0 6px 7px rgba(0,0,0,.5)); }
+.scene .tagline { color: #fff; text-shadow: 0 2px 6px rgba(0,10,40,.6); }
+.scene .btn { background: #d8bb82; border-color: #d8bb82; color: #12312d; }
+.scene .btn:hover { background: #e8d09e; color: #12312d; }
+body:has(.hero) .brand { display: none; }
 
-/* Carved title board */
-.hero h1.hero-board { margin: 0 0 4px; line-height: 0; font-size: 0; }
-.hero-board img { display: block; width: 100%; max-width: 540px; height: auto; filter: drop-shadow(0 6px 8px rgba(0,0,0,.35)); }
+/* Phones and small tablets: stacked */
+@media (max-width: 819px) {
+  body:has(.hero) .site-header { background: #4384c6; }
+  body:has(.hero) .header-inner { justify-content: center; border-bottom: 0; padding-bottom: 10px; }
+  body:has(.hero) nav a { color: #fff; }
+  .scene { background: linear-gradient(#4384c6, #1a63ae 70%); text-align: center; }
+  .scene .words { padding: 18px 14px 30px; }
+  .scene .name-board { width: 100%; max-width: 560px; margin: 0 auto; }
+  .scene .sails-away { width: 66%; max-width: 380px; margin: 20px auto 0; }
+  .scene .tagline { max-width: 330px; margin: 18px auto 22px; font-size: 23px; line-height: 1.3; }
+  .scene .photo { aspect-ratio: 1000 / 1130; background: url('sky-phone.webp') center top / cover; }
+  .scene .rope { height: 22px; margin: 0 0 -11px; position: relative; z-index: 1; background: url('rope-strip.webp') center / 100% 100%; filter: drop-shadow(0 3px 3px rgba(0,0,0,.45)); }
+}
 
-/* Boat photo inside the nautical chart frame */
-.hero-photo.chart-photo { padding: 0; position: relative; aspect-ratio: 1.889; }
-.hero-photo.chart-photo::before { display: none; }
-.hero-photo.chart-photo img.photo { position: absolute; left: 5.2%; top: 8.6%; width: 89.6%; height: 82.6%; aspect-ratio: auto; object-fit: cover; }
-.hero-photo.chart-photo img.frame { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; z-index: 1; pointer-events: none; filter: drop-shadow(0 6px 10px rgba(0,0,0,.35)); }
-
-/* Rope around the whole green section, on wider screens only */
-@media (min-width: 900px) {
-  body:has(.hero) .site-header { position: absolute; top: 0; left: 0; right: 0; z-index: 3; background: transparent; padding-top: 2.4vw; }
-  body:has(.hero) .site-header .header-inner { border-bottom-color: rgba(216,187,130,.6); }
-  body:has(.hero) .site-header .wrap,
-  .hero .wrap { padding-left: max(40px, 6.5vw); padding-right: max(40px, 6.5vw); }
-  .hero { background: #046c61 url('rope-frame.webp') center / 100% 100% no-repeat; padding-top: calc(2.4vw + 84px); padding-bottom: 3vw; }
-  .hero .hero-inner { padding-top: 32px; padding-bottom: 56px; }
+/* Wide screens: everything scales together inside the rope */
+@media (min-width: 820px) {
+  .scene { --u: calc(min(100cqw, 1500px) / 1366); position: relative; width: calc(1366 * var(--u)); height: calc(768 * var(--u)); margin: 0 auto; }
+  .scene .photo { position: absolute; left: 1.75%; right: 2.7%; top: 5%; bottom: 3.5%; border-radius: calc(26 * var(--u)) calc(90 * var(--u)) calc(26 * var(--u)) calc(26 * var(--u)); background: url('sky-wide.webp') calc(-24 * var(--u)) calc(-38 * var(--u)) / calc(1366 * var(--u)) calc(768 * var(--u)) no-repeat; }
+  .scene .rope { position: absolute; inset: 0; z-index: 1; background: url('rope-clear.webp') 0 0 / 100% 100%; filter: drop-shadow(0 4px 4px rgba(0,0,0,.45)); pointer-events: none; }
+  .scene .words { position: absolute; z-index: 2; left: calc(58 * var(--u)); top: calc(165 * var(--u)); width: calc(750 * var(--u)); text-align: center; }
+  .scene .name-board { width: 100%; }
+  .scene .sails-away { width: calc(428 * var(--u)); margin: calc(38 * var(--u)) auto 0; }
+  .scene .tagline { width: calc(380 * var(--u)); margin: calc(28 * var(--u)) auto calc(20 * var(--u)); font-size: calc(25 * var(--u)); line-height: 1.3; }
+  .scene .btn { padding: calc(12 * var(--u)) calc(26 * var(--u)); font-size: max(11px, calc(13 * var(--u))); }
+  body:has(.hero) .site-header { position: absolute; top: 0; left: 0; right: 0; z-index: 3; background: transparent; container-type: inline-size; }
+  body:has(.hero) .header-inner { --u: calc(min(100cqw, 1500px) / 1366); max-width: calc(1366 * var(--u)); padding: calc(68 * var(--u)) calc(80 * var(--u)) 0; justify-content: flex-start; border-bottom: 0; }
+  body:has(.hero) nav a { color: #fff; text-shadow: 0 1px 4px rgba(0,0,50,.6); }
 }
